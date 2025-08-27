@@ -1,0 +1,26 @@
+
+        body {
+            background-color: bisque;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        /* Estilo para cada jogo */
+        .game {
+            margin-bottom: 20px;
+        }
+        /* Estilo para os botões */
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #4CAF50; /* Cor de fundo */
+            color: white; /* Cor do texto */
+            transition: background-color 0.3s; /* Transição suave */
+        }
+        /* Efeito de hover para os botões */
+        button:hover {
+            background-color: #45a049; /* Cor de fundo ao passar o mouse */
+        }
+    
